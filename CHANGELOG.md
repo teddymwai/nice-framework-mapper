@@ -9,6 +9,21 @@ All notable architectural enhancements, security invariants, interactive dashboa
 
 ---
 
+## [v1.3.2 — 2026-12-02] Lagopus Islandorum (Ecosystem Referrer Footer & Local Harness Isolation)
+
+| Field | Value |
+| :--- | :--- |
+| **Taxonomic Identifier** | `LagopusIslandorum_v1.3.2` |
+| **Stage / Branch** | `GA` (`beta/unstable-nightly` -> `staging` -> `main`) |
+| **Primary Subsystems** | Browser TKS Mapper (`index.html`), Git Hygiene (`.gitignore`), SDLC Governance (`docs/push2git.md`, `docs/RELEASE_REGISTER.md`) |
+| **Validation Status** | `python3 -m compileall -q .` passed; `python3 nice_mapper.py --selftest` passed (`tks_pool=2211, matches=3`); `python3 -m unittest discover -s tests -v` passed (6/6); TedRedCraft Tier 1 (`pre-commit`) and Tier 2 (`pre-push`) passed with `0 surface finding(s), 0 canonical root cause(s)`. |
+
+### Architectural & Governance Updates
+- **Ecosystem Referrer Strip & Dossier Sign-Off (`index.html`)**: Added the `MORE FROM TEDCRAFT & EDULIS SSH` capsule strip (`tedcraft.dev`, `blog.tedcraft.dev`, `UnnestStudio`, `NICE Competence Mapper`, `Works Catalogue`, `GitHub Source`), `tedcraft.dev` Edulis signet social capsule, and `DOSSIER-NFM // ESSH` identifier in `site-footer`.
+- **Local-Only Harness Isolation (`.gitignore`, `docs/push2git.md`)**: Excluded local Antigravity harness scaffolding (`AGENTS.md`, `GEMINI.md`, `HARNESS.md`, `KICKOFF_PROMPT.md`, `.agents/`, `templates/`, `tools/git_hooks/`, `.redcraft.toml`) from public Git tracking while preserving active local disk enforcement and `core.hooksPath` hooks.
+
+---
+
 ## [v1.3.1 — 2026-11-25] Lagopus Islandorum (NIST NICE v2.2.0 Live Sources & Provenance)
 
 | Field | Value |

@@ -11,3 +11,13 @@ reports/
 *.session_cache.json
 *.har
 .redcraft/blackboard.db*
+
+# Local Antigravity Harness (active locally on disk; excluded from public Git)
+AGENTS.md
+GEMINI.md
+HARNESS.md
+KICKOFF_PROMPT.md
+.agents/
+templates/
+tools/git_hooks/
+.redcraft.toml

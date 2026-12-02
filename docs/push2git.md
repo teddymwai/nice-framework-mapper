@@ -20,8 +20,9 @@ This guide defines the end-to-end review, verification, commit, and 3-tier relea
    - Every tool under `tools/<tool>/` must include a 5-section senior-engineer `README.md` (*Architectural Overview*, *Deployment & Environment Resolution*, *Credential & Authentication Guide*, *How to Run*, *Output Artifacts*).
    - Every dashboard under `tools/<tool>/static/` must be named `<tool>_dashboard.html` (never naked `index.html`) and implement all 7 interactive capabilities (run creation deck, live event monitor, multi-session `409` one-click reset, state hydration on refresh, in-app report drawer with on-demand markdown synthesis, `--dashboard` in-tandem daemon lifecycle, and `file://` offline preview mode).
    - Historical or deprecated scripts must be quarantined under `tools/legacy/archive/` or archived via the **Commit-and-Purge Reference Pattern**.
-4. **Tiered Docs-as-Code & Single Canonical Roadmap**:
-   - Durable specifications (`specs/`), constitutions (`AGENTS.md`, `HARNESS.md`), release register (`docs/RELEASE_REGISTER.md`), paginated changelog (`CHANGELOG.md`), and the **single canonical roadmap** (`docs/UPCOMING_FEATURES.md`) are tracked in Git.
+4. **Tiered Docs-as-Code, Harness Visibility & Single Canonical Roadmap**:
+   - Durable specifications (`specs/`), release register (`docs/RELEASE_REGISTER.md`), paginated changelog (`CHANGELOG.md`), and the **single canonical roadmap** (`docs/UPCOMING_FEATURES.md`) are tracked in Git.
+   - Local Antigravity harness files (`AGENTS.md`, `GEMINI.md`, `HARNESS.md`, `KICKOFF_PROMPT.md`, `.agents/`, `templates/`, `tools/git_hooks/`, `.redcraft.toml`) remain `.gitignore`d by default so Antigravity and `core.hooksPath` enforce them locally without leaking internal scaffolding into public repositories (`bootstrap.sh --track-harness` opts private team repos in).
    - Volatile sprint scratchpads and daily manual QA logs are externalized to Notion (`docs/trackers/README.md`).
 5. **Commit Subject Integrity**:
    - When the lead or operator specifies an exact commit subject line, preserve that requested first line **verbatim** while structuring the commit body with `Why:`, `Trade-off:`, and `Touches:`. Never `--amend` commits already pushed to remote.
